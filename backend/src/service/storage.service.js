@@ -7,16 +7,15 @@ var imagekit = new ImageKit({
     urlEndpoint : process.env.IMAGEKIT_URL_ENDPOINT
 });
 
-// function create that take file from us and upload on imagekit
 function uploadFile(file){
-    return new Promise((resolve, reject) => {    // we create promise bcz we don,t know kitna time lgega file upload hone me
-       // we file upload call resolve , if not upload or any error come then call reject  
+    return new Promise((resolve, reject) => {    
+       
        imagekit.upload({  
-        file:file.buffer,   // buffer ke andr hi original file hoti hai
-        fileName:(new mongoose.Types.ObjectId()).toString(),   // random name hoga files ka same nhi hoga
-        folder:"rohan-audio"    // create folder of name rohan-audio and store files in that
+        file:file.buffer,   
+        fileName:(new mongoose.Types.ObjectId()).toString(),   
+        folder:"rohan-audio"    
 
-       },(error,result)=>{  // if file not upload -> error, if uplaod -> result
+       },(error,result)=>{  
             if(error){
                 reject(error);
             } else {

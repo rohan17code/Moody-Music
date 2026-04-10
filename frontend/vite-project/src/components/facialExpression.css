@@ -1,0 +1,87 @@
+.facial-expression-container {
+  min-height: 100vh;
+  background-color: black;
+  color: white;
+  padding: 30px 70px;
+}
+
+.top-section {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.video-box video {
+  width: 360px;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.detect-btn-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 70px;
+}
+.detect-btn {
+  background-color: black;
+  color: white;
+  border: 1px solid white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: transform 0.08s ease, box-shadow 0.08s ease;
+  box-shadow: 0 6px 0 #444;
+}
+
+.detect-btn:active {
+  transform: translateY(6px) scale(0.98);
+  box-shadow: 0 0px 0 #444;
+}
+.detect-btn.pressed {
+  transform: translateY(6px) scale(0.98);
+  box-shadow: 0 0 0 #444;
+}
+.detect-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  box-shadow: 0 6px 0 #444;
+}
+
+.mood-display {
+  flex: 1;
+  text-align: center;
+  margin-top: 40px;
+}
+
+.mood-display h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #d1d5db;
+}
+
+.mood-display p {
+  font-size: 38px;
+  font-weight: 700;
+  color: #22c55e;
+  letter-spacing: 2px;
+}
+
+.title-box {
+  text-align: right;
+  min-width: 250px;
+}
+
+.title-box i {
+  font-size: 50px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.title-box h1 {
+  font-size: 26px;
+  letter-spacing: 2px;
+}

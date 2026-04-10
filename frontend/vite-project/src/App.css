@@ -1,0 +1,29 @@
+/* Container must be relative so the branding can be absolute to it */
+.app-container {
+    position: relative;
+    min-height: 100vh;
+    background-color: #121212; /* Your dark background */
+    color: white;
+}
+
+.branding-container {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 10; /* Keeps it above other elements */
+}
+
+.music-logo {
+    font-size: 3rem; /* Large icon size */
+    margin-bottom: -5px;
+}
+
+.brand-name {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0;
+}
